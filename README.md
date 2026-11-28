@@ -1,46 +1,46 @@
-Hi, I'm Mr.HellWai
 
-About Me
+<div align="center">
 
-I'm a cybersecurity student focused on penetration testing and system analysis.
-I enjoy exploring vulnerabilities, writing scripts, and understanding how systems break — and how to fix them.
+# こんにちは! I'm Mr.HellWai
 
-Skills
+### Welcome to my little corner of GitHub
 
-- Penetration Testing
-- Networking
-- Linux / Kali Linux
-- Bash scripting
-- Python (basic automation & tools)
+*Learning, building and exploring the digital world.*
 
-Tools & Tech
+🌙 Anime • Code • Creativity
 
-- Kali Linux
-- Nmap
-- Burp Suite
-- Metasploit
-- Wireshark
+</div>
 
-Current Focus
+---
 
-- Web application security
-- Privilege escalation
-- CTF challenges
+## About Me
 
-Projects
+- Currently learning programming
+- Exploring new technologies
+- Interested in creative projects
+- Building my skills one step at a time
 
-You can find my work in the repositories below.
-Most of them are experiments, scripts, or learning-based projects.
+## Interests
 
-GitHub Stats
+- Programming
+- Anime & Japanese aesthetics
+- Technology
+- Digital creativity
 
-"stats" (https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=false&theme=tokyonight)
-"langs" (https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+## My GitHub
 
-Style
+<div align="center">
 
-Minimal. Clean. Functional.
+*More projects coming soon...*
 
-Contact
+</div>
 
-No unnecessary noise. If needed — you know where to find me.
+---
+
+<div align="center">
+
+「 小さな一歩が未来を作る 」
+
+*Every small step builds the future.*
+
+</div>
